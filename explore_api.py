@@ -1,4 +1,7 @@
 import requests
+import json
+
+
 
 URL = "https://api.jolpi.ca/ergast/f1/2024/races.json"
 
@@ -10,4 +13,5 @@ races = data["MRData"]["RaceTable"]["Races"]
 
 print(f"Number of races: {len(races)}")
 for race in races[:3]:
-    print(race["round"], race["raceName"], race["date"])
+    print(race["round"], race["raceName"], race["date"],race["Circuit"]["circuitName"], race["Circuit"]["Location"]["country"])
+#print(json.dumps(races[0], indent=2))
