@@ -1,5 +1,5 @@
 from fastapi import Depends, FastAPI, HTTPException, Path
-
+from fastapi.responses import RedirectResponse
 from app import queries
 from app.database import get_connection
 from app.schemas import CircuitWinnerOut, DriverOut, RaceOut, StandingOut
@@ -13,6 +13,9 @@ app = FastAPI(
     ),
 )
 
+@app.get("/", include_in_schema=False)
+def root():
+    return RedirectResponse(url="/docs")
 
 def get_db():
     conn = get_connection()
