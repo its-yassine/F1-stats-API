@@ -1,4 +1,15 @@
+---
+title: F1 Stats API
+emoji: 🏎️
+colorFrom: red
+colorTo: gray
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # F1 Stats API
+
 
 A REST API written in Python that serves Formula 1 statistics from a local SQLite database. The data comes from the [Jolpica F1 API](https://github.com/jolpica/jolpica-f1), the open-source successor to the Ergast F1 API.
 
