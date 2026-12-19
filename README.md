@@ -1,13 +1,3 @@
----
-title: F1 Stats API
-emoji: 🏎️
-colorFrom: red
-colorTo: gray
-sdk: docker
-app_port: 7860
-pinned: false
----
-
 # F1 Stats API
 
 
